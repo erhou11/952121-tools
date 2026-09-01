@@ -1,0 +1,4 @@
+0 1 * * * systemctl restart sing-box;rc-service sing-box restart
+7 9 * * * "/root/.acme.sh"/acme.sh --cron --home "/root/.acme.sh" > /dev/null
+30 3 * * * /usr/bin/python3 /root/baidu_push.py >> /var/log/952121_baidu_push_cron.log 2>&1
+*/5 * * * * /usr/bin/bash /root/monitor.sh
