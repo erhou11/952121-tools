@@ -25,6 +25,8 @@ PASS  MIDI contains note data                                           notes=10
 PASS  every labelled section is played in the MIDI (>=2 tracks)         bad=[]
 PASS  MIDI covers the full 112-bar form                                 last event bar=111.9
 PASS  MIDI has a lead vocal melody track                                lead notes=672
+PASS  PDF lyric sheet contains every section label                      missing=[]
+PASS  PDF chord chart carries the form map and chord symbols            
 PASS  demo file exists (demo.mp3)                                       
 PASS  demo.mp3 duration is 2-4 minutes                                  178.1s = 2:58
 PASS  demo file exists (demo-instrumental.mp3)                          
@@ -37,4 +39,4 @@ PASS  sung demo is audible (rms > 0.05)                                 rms=0.18
 PASS  sung demo reaches a complete (quiet) ending                       last3s_rms=0.0020
 PASS  lyric sheet presents every section's opening line in song order   positions=[59, 130, 177, 246, 458, 610]
 ------------------------------------------------------------------------------
-35/35 checks passed
+37/37 checks passed

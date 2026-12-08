@@ -145,6 +145,20 @@ try:
 except Exception as exc:
     chk("MIDI parses", False, repr(exc))
 
+# ---------------- PDFs ----------------
+try:
+    from pypdf import PdfReader
+    lt = " ".join(pg.extract_text() for pg in PdfReader(p("lyrics.pdf")).pages).lower()
+    need = ["intro", "verse 1", "pre-chorus", "chorus", "verse 2", "pre-chorus 2",
+            "chorus 2", "bridge", "chorus 3", "outro"]
+    chk("PDF lyric sheet contains every section label", all(n in lt for n in need),
+        f"missing={[n for n in need if n not in lt]}")
+    ct = " ".join(pg.extract_text() for pg in PdfReader(p("chords.pdf")).pages).lower()
+    chk("PDF chord chart carries the form map and chord symbols",
+        "form map" in ct and "em5" in ct and "bars" in ct)
+except Exception as exc:
+    chk("PDF deliverables readable", False, repr(exc))
+
 # ---------------- audio ----------------
 def dur(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
