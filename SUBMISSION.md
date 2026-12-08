@@ -10,7 +10,9 @@
 
 | Asset | Direct link |
 |---|---|
-| **Master MP4** (final) | https://github.com/erhou11/952121-tools/blob/tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4 — raw: https://raw.githubusercontent.com/erhou11/952121-tools/tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4 |
+| **Master MP4 — play in browser** (`video/mp4`, streams) | https://cdn.jsdelivr.net/gh/erhou11/952121-tools@tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4 |
+| **Master MP4 — raw download** (13.1 MB) | https://raw.githubusercontent.com/erhou11/952121-tools/tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4 |
+| **Master MP4 — on GitHub** | https://github.com/erhou11/952121-tools/blob/tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4 |
 | **Thumbnail** (1080×1920 PNG) | https://raw.githubusercontent.com/erhou11/952121-tools/tsk-4m1nhp36-space-magic/thumbnail.png |
 | **Thumbnail** (JPG) | https://raw.githubusercontent.com/erhou11/952121-tools/tsk-4m1nhp36-space-magic/thumbnail.jpg |
 | **Credits & rights record** | https://github.com/erhou11/952121-tools/blob/tsk-4m1nhp36-space-magic/CREDITS-AND-RIGHTS.md |
@@ -28,7 +30,8 @@
 | Watermark | None (no tool watermark, logo, or overlay) |
 | Playability | Decodes start to finish with no errors; no black segment ≥ 0.2 s (`blackdetect`), no frozen or placeholder frames |
 | Placeholder text / draft markers | None — every caption is final story copy |
-| File size | 13.1 MB, `+faststart` (streams as it downloads) |
+| File size | 13.1 MB (13,065,593 bytes), `+faststart` (streams as it downloads) |
+| Checksum | `sha256` of the delivered MP4 is printed by `curl -s <raw link> | sha256sum` and matches the file in this branch exactly |
 
 Frame-by-frame verification was done by extracting stills at 0.2, 2, 6.5, 8, 12, 18, 23, 28, 33, 39, 44, 48, 52, 55 and 56.8 s and inspecting each one: all captions are fully inside the frame with no cropping, the horizon and text never collide, and no frame is black or broken.
 

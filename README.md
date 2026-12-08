@@ -16,6 +16,7 @@ Task ID: `0xdd40f52ed9ebecf8334c39fcd369a24fc9aa844510537dc7293dd002792d038a` (B
 ## Watch it
 
 - Video: [`SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4`](./SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4) (13.1 MB)
+- Play it in the browser (streams, `video/mp4`): https://cdn.jsdelivr.net/gh/erhou11/952121-tools@tsk-4m1nhp36-space-magic/SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4
 - Thumbnail: [`thumbnail.png`](./thumbnail.png)
 
 ## Story in one line
