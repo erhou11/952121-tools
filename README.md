@@ -1,21 +1,27 @@
-# 952121 Tools · 免费在线工具箱
+# TSK-4M1NHP36 — "Signal from the Violet Zone" (Episode 1: The Crystal Remembers)
 
-一个免费的在线工具站，中英双语，全部工具浏览器本地运行，隐私安全。
+Delivery branch for Taskmarket task **TSK-4M1NHP36** — *Original 1980s New Age Space-Magic Instagram Video*.
 
-**网址**：https://www.952121.xyz
+Task ID: `0xdd40f52ed9ebecf8334c39fcd369a24fc9aa844510537dc7293dd002792d038a` (Base, 1.00 USDC)
 
-## 功能
-- 100+ 免费在线工具，覆盖：图片处理、Word/PDF 互转、开发、文本、生成器、转换器、数学、日期、安全、设计等 10 大分类。
-- 纯前端实现，数据不上传服务器（图片、文档转换除外，走后端 LibreOffice 真转换）。
-- 中英双语，响应式，适配移动端。
+## What is here
 
-## 技术
-- 静态站点生成器 `build.py` + 模块化工具库（tools_extra*.py）
-- nginx + FastAPI 后端（/api、/geo、/health、/convert）
-- Cloudflare 代理，自建监控告警
-- 打赏：支付宝（国内）/ PayPal（海外），按地区默认
+| File | What it is |
+|---|---|
+| `SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4` | The finished pilot. 57.0 s, 720×1280 (9:16), H.264 High / yuv420p / 24 fps, AAC 48 kHz stereo, `+faststart`. No watermark. |
+| `thumbnail.png` / `thumbnail.jpg` | Clean 1080×1920 cover frame taken from the video (0:44), no text overlay. |
+| `CREDITS-AND-RIGHTS.md` | Full credits and rights record: every character, script line, shot, music cue, SFX and font, with its origin, permission basis, and the rights granted to the creator. |
+| `SUBMISSION.md` | The submission brief: spec table, story beats, Instagram title and caption suggestions, credits summary, and verification results. |
 
-## 开发
-```bash
-python build.py   # 生成静态页到 public/
-```
+## Watch it
+
+- Video: [`SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4`](./SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4) (13.1 MB)
+- Thumbnail: [`thumbnail.png`](./thumbnail.png)
+
+## Story in one line
+
+A silent robed traveller on a 1980s neon plain touches a floating crystal; the sky tears open into a nebula of crystal islands, and an ancient golden eye offers her a hand.
+
+## Rights in one line
+
+All characters, story, visuals, score and effects were created for this task; the creator receives full commercial and social-media rights with no attribution required (see `CREDITS-AND-RIGHTS.md`).
