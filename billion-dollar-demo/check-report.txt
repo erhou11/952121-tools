@@ -1,0 +1,40 @@
+==============================================================================
+TSK-RB1R2Q5S — acceptance regression check
+==============================================================================
+PASS  lyric sheet labels every section                                  missing=[]
+PASS  at least two verses                                               verses=2
+PASS  recurring chorus (>=2 labelled chorus sections)                   chorus sections=3
+PASS  bridge / contrasting middle section                               
+PASS  complete ending in outro                                          
+PASS  AI-bubble themes addressed concretely                             missing=[]
+PASS  no borrowed lyrics from the referenced song                       hits=[]
+PASS  lyric sheet has enough material for 2-4 min                       words=735
+PASS  chord chart present                                               
+PASS  chord chart covers [Intro]                                        
+PASS  chord chart covers [Verse]                                        
+PASS  chord chart covers [Pre-Chorus]                                   
+PASS  chord chart covers [Chorus]                                       
+PASS  chord chart covers [Bridge]                                       
+PASS  chord chart covers [Outro]                                        
+PASS  chord chart names chords                                          found=['A', 'Am', 'B', 'B7', 'C', 'C5', 'D', 'D5']
+PASS  chord chart gives per-section bar counts                          
+PASS  MIDI parses                                                       
+PASS  MIDI has 4+ instrument tracks                                     tracks=['Billion-Dollar Demo', 'Lead Vocal Melody', 'Distortion Guitar', 'Bass', 'Drums']
+PASS  MIDI tempo = 128 BPM                                              tempo=128.00
+PASS  MIDI contains note data                                           notes=10092
+PASS  every labelled section is played in the MIDI (>=2 tracks)         bad=[]
+PASS  MIDI covers the full 112-bar form                                 last event bar=111.9
+PASS  MIDI has a lead vocal melody track                                lead notes=672
+PASS  demo file exists (demo.mp3)                                       
+PASS  demo.mp3 duration is 2-4 minutes                                  178.1s = 2:58
+PASS  demo file exists (demo-instrumental.mp3)                          
+PASS  demo-instrumental.mp3 duration is 2-4 minutes                     210.9s = 3:30
+PASS  demo file exists (demo.wav)                                       
+PASS  demo.wav duration is 2-4 minutes                                  210.9s = 3:30
+PASS  instrumental demo is audible (rms > 0.02)                         rms=0.165
+PASS  instrumental demo has an identifiable pulse                       1411 onsets in 211s
+PASS  sung demo is audible (rms > 0.05)                                 rms=0.186
+PASS  sung demo reaches a complete (quiet) ending                       last3s_rms=0.0020
+PASS  lyric sheet presents every section's opening line in song order   positions=[59, 130, 177, 246, 458, 610]
+------------------------------------------------------------------------------
+35/35 checks passed
