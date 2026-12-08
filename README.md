@@ -45,11 +45,14 @@ its standard tactics use. They are not assumptions added by this proof. Section
 
 ## Quick start
 
+This project lives on the branch `pythagoras-lean4` of the repository
+`erhou11/952121-tools`. Clone only that branch:
+
 ```bash
 # 1. Install the Lean toolchain manager once (if you do not have it):
 #    curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
 # 2. Then:
-git clone https://github.com/erhou11/pythagoras-lean4.git
+git clone -b pythagoras-lean4 https://github.com/erhou11/952121-tools.git pythagoras-lean4
 cd pythagoras-lean4
 lake build
 lake env lean CheckAxioms.lean
