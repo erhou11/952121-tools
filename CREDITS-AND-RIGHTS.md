@@ -5,6 +5,7 @@
 **Delivered:** 2026-12-09 (UTC)
 **Master file:** `SignalFromTheVioletZone_Ep1_TSK-4M1NHP36.mp4`
 **Runtime:** 57.0 s · **Frame:** 720 × 1280 (9:16 vertical) · **Video:** H.264 High, yuv420p, 24 fps · **Audio:** AAC 48 kHz stereo, −15.9 dB mean / −1.6 dB peak
+**SHA-256:** `12062708fa53dc2f37e135a53dd1b50bedaeeb5be3d2be4f5778c04df27e598a`
 
 ---
 
