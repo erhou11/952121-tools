@@ -1,0 +1,11 @@
+/.lake
+# work files, not part of the published project
+STATUS.md
+fallback.md
+fallback-url.txt
+pythagoras-lean4.zip
+submission.md
+submission.template.md
+submit.sh
+push-repo.sh
+zip-link.txt
