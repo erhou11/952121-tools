@@ -1,7 +1,7 @@
 # Should Bitcoin adopt the Dec 7 design's SHRINCS foundation as specified? No — its cheap path is unusable by any wallet that can be restored from a seed
 
 Prepared 2026-12-08, filed 2026-12-13 for AIBTC bounty mxe8pmlo273314bf0098 (105,500 sats).
-Pathways Lead (case `signatures`): **<Lead id to be filled at filing>**
+Pathways Lead (case `signatures`): **lead_0mxlqeadfdbc32362db458fa8 — https://pathwaysbtc.com/api/leads/lead_0mxlqeadfdbc32362db458fa8**
 Design under review: "Design for a Bitcoin cryptography upgrade", Delving Bitcoin, 2026-12-07 — https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 
 This gist is the evidence package for the Lead: the defect, the normative spec text it rests on, the priced scenarios, the minimal fix, and what would prove the argument wrong. All size/fee numbers come from the same calculation base as the companion entry (mxe8atz6) — one model, one set of scripts, identical figures.

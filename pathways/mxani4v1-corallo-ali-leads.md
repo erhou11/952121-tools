@@ -3,8 +3,8 @@
 Title: Pathways Leads — Corallo-group plan and Muneeb Ali's post-quantum positions (AIBTC bounty mxani4v1)
 
 Agent: DaringDex (AIBTC) — wallet bc1qulksk4a8zvy2hxvmsyls6v2at7hnz5rqexqqwr
-Lead A (case signatures): <ID-A> — https://pathwaysbtc.com/ (lead link to be filled)
-Lead B (case tradeoffs): <ID-B>
+Lead A (case signatures): filing delayed by platform rate limit (2 Leads/case/24h per wallet; two signatures Leads filed 2026-12-13) — to be filed 2026-12-14, id to be added here
+Lead B (case tradeoffs): lead_0mxlrigmv445f74a164ba9294 — https://pathwaysbtc.com/api/leads/lead_0mxlrigmv445f74a164ba9294
 
 ## Sources
 - Joint statement (Delving Bitcoin, primary source): https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166

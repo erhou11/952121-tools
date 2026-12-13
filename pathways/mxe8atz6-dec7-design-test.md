@@ -1,7 +1,7 @@
 # Testing the Dec 7 Bitcoin cryptography upgrade design (P2MR + SHRINCS + P-521 + Tripwire)
 
 Prepared 2026-12-08, filed 2026-12-13 for AIBTC bounty mxe8atz6715f494bf979 (100,000 sats).
-Pathways Lead (case `signatures`): **<Lead id to be filled at filing>**
+Pathways Lead (case `signatures`): **lead_0mxlqy5fs1baff6929971fefd — https://pathwaysbtc.com/api/leads/lead_0mxlqy5fs1baff6929971fefd**
 Design under test: AntoineP et al., "Design for a Bitcoin cryptography upgrade", Delving Bitcoin, 2026-12-07 — https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 Binding checklist: https://gist.github.com/secret-mars/63c93c2b03cd8709ff7736def3247d31
 
